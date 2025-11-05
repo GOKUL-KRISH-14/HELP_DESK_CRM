@@ -1,0 +1,49 @@
+Back-end performance refers to how efficiently the server handles requests, manages data, and responds to clients.
+
+A. Key Performance Metrics
+
+Response Time: Time API takes to process requests and return data.
+
+Throughput: Number of requests server can handle per second.
+
+Database Query Efficiency: Speed of MongoDB operations (find, update, insert).
+
+Scalability: Ability to handle more users/tickets without slowing down.
+
+CPU/Memory Usage: Efficient resource use under load.
+
+Error Rate: Number of failed requests or crashes.
+
+B. Back-End Optimization Techniques
+
+Efficient Routing:
+
+Group similar routes (/tickets, /users) using Express Router.
+
+Database Indexing:
+
+Index frequently queried fields (userId, status) in MongoDB.
+
+Pagination:
+
+Avoid fetching all tickets at once → paginate /tickets endpoint.
+
+Asynchronous Operations:
+
+Use async/await properly to prevent blocking the event loop.
+
+Caching:
+
+Cache frequently accessed data (e.g., list of users, open tickets) in memory or Redis.
+
+Authentication Middleware:
+
+JWT validation is lightweight and prevents unauthorized requests.
+
+Error Logging:
+
+Use morgan or winston for logging backend errors and performance bottlenecks.
+
+Security:
+
+Prevent slow attacks (rate limiting), sanitize inputs to prevent DB injection.

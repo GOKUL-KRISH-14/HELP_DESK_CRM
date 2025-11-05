@@ -1,0 +1,60 @@
+Project Purpose
+
+The main purpose of the project is to provide a centralized platform for:
+
+Managing user support requests (tickets)
+
+Tracking ticket status
+
+Allowing admins to monitor and respond to tickets efficiently
+
+Managing users and their activities
+
+Providing secure access with authentication and authorization
+
+This system is useful for companies where customer support or IT helpdesk is required.
+
+Key Features
+1. User-Side Features
+
+Authentication and Registration:
+
+Users can register and login using secure credentials.
+
+JWT-based authentication ensures secure sessions.
+
+Ticket Management:
+
+Users can create tickets describing an issue or request.
+
+View their ticket history and status (Open, Resolved).
+
+Edit or delete tickets before admin action (optional).
+
+Dashboard:
+
+Users see an overview of total, open, and resolved tickets.
+
+Responsive and interactive interface with React.js.
+
+2. Admin-Side Features
+
+Authentication:
+
+Admins log in separately (/admin/login) with higher privileges.
+
+Local storage or JWT can store admin session.
+
+Admin Dashboard:
+
+View all tickets submitted by users.
+
+Filter tickets by status, user, or priority.
+
+Respond to tickets, update status, and manage users.
+
+User Management:
+
+List all registered users.
+
+Admin can view user details and ticket history.

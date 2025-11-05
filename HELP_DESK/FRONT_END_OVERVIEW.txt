@@ -1,0 +1,55 @@
+Front-End Performance
+
+Front-end performance refers to how fast, responsive, and efficient the client-side application runs. For your React-based Help Desk project:
+
+A. Key Performance Metrics
+
+Loading Time: Time taken to render the page after navigation.
+
+Render Time: How quickly React renders components after state changes.
+
+Time to Interactive (TTI): How soon the user can interact with UI elements.
+
+Frame Rate / Responsiveness: Smoothness of animations, hover effects, and dashboard transitions.
+
+Bundle Size: Smaller JS/CSS bundles → faster loading.
+
+B. Front-End Optimization Techniques
+
+Code Splitting:
+
+Split React components using React.lazy and Suspense to load only what’s needed.
+
+Memoization:
+
+Use React.memo, useMemo, useCallback to prevent unnecessary re-renders.
+
+Efficient State Management:
+
+Avoid redundant useEffect calls.
+
+Keep global state (AuthContext) minimal.
+
+API Request Optimization:
+
+Cache data (tickets, users) to avoid repeated fetch calls.
+
+Use Axios interceptors for token management.
+
+Static Asset Optimization:
+
+Compress images/icons (react-icons are optimized already).
+
+TailwindCSS tree-shaking reduces unused CSS.
+
+Lazy Loading Routes:
+
+Load heavy pages (Dashboard, TicketEdit) only when user navigates there.
+
+Responsive Design:
+
+Tailwind ensures layouts work on mobile and desktop efficiently.
+
+Error Handling:
+
+Proper loading spinners and error messages improve perceived performance.
